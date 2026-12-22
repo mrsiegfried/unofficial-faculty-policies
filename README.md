@@ -1,6 +1,6 @@
 # Mines Handbook and Procedures docs (example)
 
-An example documentation site for the Colorado School of Mines Faculty Handbook 2026-2027 and Procedures Manual (Updated Summer 2026), built with Sphinx and the Read the Docs theme. It is not an official Mines site. Cross check any information with the official [Handbook](https://facultyhandbook.mines.edu/facultyhandbook/) and [Procedurees](https://academicaffairs.mines.edu/procedures-manual/) documents for anything important, and use this at your own risk
+An example documentation site for the Colorado School of Mines Faculty Handbook 2026-2027 and Procedures Manual (Updated Summer 2026), built with Sphinx and the Read the Docs theme. It is not an official Mines site. Cross check any information with the official [Handbook](https://facultyhandbook.mines.edu/facultyhandbook/) and [Procedures](https://academicaffairs.mines.edu/procedures-manual/) documents for anything important, and use this at your own risk
 
 ## Host it on Read the Docs
 
