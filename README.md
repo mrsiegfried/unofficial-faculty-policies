@@ -19,6 +19,8 @@ After that, each push to GitHub rebuilds the site. A build stops if a link is br
 
 - Section numbers are typed in the headings. The site never generates them.
 - A line such as `(hb-4-1-2)=` above a heading is that section's link name: `hb` for the Handbook, `pm` for Procedures. Leave it in place, and link to it with `[4.1.2](#hb-4-1-2)`. Search by section number uses these names too.
+- Searching for words in quotation marks finds that exact wording, in either case. `docs/_static/phrase-search.js` does this with a copy of the text that `docs/conf.py` saves at each build, so new pages are included automatically.
+- Every table needs at least one row under its headings, even an empty one, or the PDF build fails.
 - `{style=upper-alpha}` above a list letters it A, B, C. `{style=lower-alpha}` gives a, b, c.
 - "Site note" boxes are not part of the documents.
 

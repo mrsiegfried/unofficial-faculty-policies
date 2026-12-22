@@ -169,8 +169,23 @@ html.writer-html5 .rst-content table.docutils th {
   font-size: 12px;
   white-space: nowrap;
 }
-.has-section-matches #search-results {
+.has-section-matches #search-results,
+.has-phrase-matches #search-results {
   display: none;
+}
+
+.phrase-match {
+  margin-bottom: 14px;
+}
+.phrase-match blockquote {
+  margin: 4px 0 4px 16px;
+  font-size: 15px;
+}
+.rst-content mark.phrase-highlight {
+  font-style: inherit;
+  font-weight: inherit;
+  background: var(--golden-tech);
+  color: var(--dark-blue);
 }
 
 /* Example searches on the home page. The theme would show them in red. */

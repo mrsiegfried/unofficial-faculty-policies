@@ -5,7 +5,15 @@ The full text of two Colorado School of Mines documents, one page per numbered s
 - [Handbook](handbook/index.md): the Faculty Handbook 2026-2027.
 - [Procedures](procedures/index.md): the Academic Affairs Procedures Manual, Updated Summer 2026.
 
-Section numbers are the documents' own. Both start at 1, so 4.5 in the Handbook and 4.5 in Procedures are different sections. To go straight to a section, type its number in the search box, such as `8.1.6`, `11.3.4 B` or `procedures 4.5`.
+Section numbers are the documents' own. Both start at 1, so 4.5 in the Handbook and 4.5 in Procedures are different sections. To go straight to a section, type its number in the search box, such as `8.1.6`, `11.3.4 B` or `procedures 4.5`. To find exact wording, put it in quotation marks, such as `"his or her"`.
+
+```{toctree}
+:hidden:
+
+handbook/index
+procedures/index
+about-the-text
+```
 
 ## Find it fast
 
@@ -25,11 +33,3 @@ Section numbers are the documents' own. Both start at 1, so 4.5 in the Handbook 
 | Emeritus status | [4.1.4](#hb-4-1-4) | [8.11](#pm-8-11), [3.8](#pm-3-8) |
 
 The topic list above, the short lines under "Handbook" and "Procedures", and boxes marked "Site note" are not part of either document. See [how the text was checked](about-the-text.md).
-
-```{toctree}
-:hidden:
-
-handbook/index
-procedures/index
-about-the-text
-```

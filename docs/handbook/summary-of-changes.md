@@ -2,6 +2,9 @@
 
 ## Handbook Changes Approved by the Board of Trustees May 1, 2026
 
+```{tabularcolumns} \X{2}{10}\X{6}{10}\X{2}{10}
+```
+
 | Subject | Description | Handbook Sections |
 | --- | --- | --- |
 | Preface and Various Sections | Remove Administrative Faculty throughout handbook, as the Faculty Handbook no longer covers Administrative Faculty.<br>Left one section to cover faculty that may serve in administrative positions. Change Administrative Faculty to University Staff where applicable for sections that this position remains in the Faculty Handbook.<br>Revised the following:<br>Office of Legal Services to Office of General Counsel, Emeritus to Emeritus/Emerita, and Vice President for Research & Technology Transfer to Vice President for Research in various sections | Various |
