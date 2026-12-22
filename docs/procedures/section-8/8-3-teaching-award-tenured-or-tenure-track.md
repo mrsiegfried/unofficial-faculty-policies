@@ -21,6 +21,7 @@ Nominations should be developed with input from faculty members, students, alumn
 
 | COURSE NUMBER | PERCENT EFFORT FOR COURSE | COURSE TITLE AND HOURS | AVERAGE TEACHING EVALUATION SCORE | NUMBER OF STUDENTS | COMMENTS ON COURSE DEVELOPMENT AND INNOVATIONS, STUDENT ASSESSMENT, ETC. |
 | --- | --- | --- | --- | --- | --- |
+| | | | | | |
 
 - A short-form CV (five pages or less) focusing on relevant materials.
 - Up to five letters of support from colleagues and/or students.
