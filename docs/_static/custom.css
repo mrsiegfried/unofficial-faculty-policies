@@ -1,0 +1,180 @@
+/* Colors from the Mines brand palette: https://brand.mines.edu/fonts/
+   Red is limited to one thin stripe because the brand page restricts it. */
+:root {
+  --dark-blue: #21314d;
+  --blaster-blue: #09396c;
+  --light-blue: #879ec3;
+  --pale-blue: #cfdce9;
+  --colorado-red: #cc4628;
+  --golden-tech: #f1b91a;
+  /* Lighter tints of Pale Blue, for backgrounds. */
+  --pale-tint: #e7eef4;
+  --pale-tint-light: #f3f6fa;
+}
+
+/* Page text */
+.rst-content h1,
+.rst-content h2,
+.rst-content h3,
+.rst-content h4,
+.rst-content h5,
+.rst-content h6 {
+  color: var(--dark-blue);
+}
+.wy-nav-content a,
+.wy-nav-content a:visited {
+  color: var(--blaster-blue);
+}
+.rst-content [itemprop="articleBody"] a:not(.headerlink),
+.unofficial a {
+  text-decoration: underline;
+}
+.wy-nav-content a:hover {
+  color: var(--dark-blue);
+}
+.wy-nav-content a.btn-neutral {
+  background-color: var(--pale-tint) !important;
+  color: var(--dark-blue) !important;
+}
+.rst-content .highlighted {
+  background: var(--golden-tech);
+  box-shadow: 0 0 0 2px var(--golden-tech);
+}
+
+/* Header and menu */
+.wy-side-nav-search,
+.wy-nav-top {
+  background-color: var(--blaster-blue);
+}
+.wy-side-nav-search input[type="text"] {
+  border-color: var(--light-blue);
+}
+.wy-nav-side {
+  background: var(--dark-blue);
+}
+.wy-menu-vertical p.caption {
+  color: var(--light-blue);
+}
+.wy-menu-vertical a {
+  color: #fff;
+}
+.wy-menu-vertical a:hover,
+.wy-menu-vertical a:active {
+  background-color: var(--blaster-blue);
+}
+.wy-menu-vertical li.current {
+  background: var(--pale-tint);
+}
+.wy-menu-vertical li.current a {
+  color: var(--dark-blue);
+  border-right-color: var(--pale-blue);
+}
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.on a {
+  color: var(--dark-blue);
+}
+.wy-menu-vertical li.toctree-l1.current > a {
+  border-color: var(--pale-blue);
+}
+.wy-menu-vertical li.toctree-l2.current > a,
+.wy-menu-vertical li.toctree-l2.current li.toctree-l3 > a,
+.wy-menu-vertical li.toctree-l3.current > a,
+.wy-menu-vertical li.toctree-l3.current li.toctree-l4 > a,
+.wy-menu-vertical li.current a:hover {
+  background: var(--pale-blue);
+}
+.wy-menu-vertical li.current a button.toctree-expand,
+.wy-menu-vertical li.current a:hover button.toctree-expand {
+  color: var(--dark-blue);
+}
+.wy-menu-vertical li.toctree-l1:not(.current) > a button.toctree-expand {
+  color: var(--light-blue);
+}
+
+/* Tables */
+.rst-content table.docutils,
+.rst-content table.docutils td,
+html.writer-html5 .rst-content table.docutils th {
+  border-color: var(--pale-blue);
+}
+.rst-content table.docutils thead th {
+  background: var(--pale-blue);
+  color: var(--dark-blue);
+}
+.rst-content table.docutils:not(.field-list) tr:nth-child(2n-1) td {
+  background-color: var(--pale-tint-light);
+}
+
+/* Site notes */
+.rst-content .admonition.note {
+  background: var(--pale-tint);
+}
+.rst-content .note .admonition-title {
+  background: var(--blaster-blue);
+}
+
+.unofficial {
+  padding: 10px 14px;
+  margin-bottom: 24px;
+  background: var(--pale-tint);
+  border-left: 5px solid var(--colorado-red);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Let table text wrap instead of scrolling sideways. */
+.wy-table-responsive table td,
+.wy-table-responsive table th {
+  white-space: normal;
+}
+
+/* Where the text on a page came from. */
+.rst-content .source {
+  margin-top: 36px;
+  padding-top: 12px;
+  border-top: 1px solid var(--pale-blue);
+  color: var(--dark-blue);
+  font-size: 14px;
+}
+
+/* The documents letter many of their lists. The theme would show 1, 2, 3. */
+.rst-content ol.upperalpha > li {
+  list-style: upper-alpha;
+}
+.rst-content ol.loweralpha > li {
+  list-style: lower-alpha;
+}
+.rst-content ol.arabic > li {
+  list-style: decimal;
+}
+
+/* Search results */
+.section-matches {
+  margin-bottom: 24px;
+  padding: 14px 18px 4px;
+  background: var(--pale-tint);
+  border: 1px solid var(--pale-blue);
+}
+.section-matches h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+.section-matches ul.below {
+  margin-left: 20px;
+}
+.doc-label {
+  padding: 1px 6px;
+  background: var(--pale-blue);
+  color: var(--dark-blue);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.has-section-matches #search-results {
+  display: none;
+}
+
+/* Example searches on the home page. The theme would show them in red. */
+.rst-content code.literal {
+  border-color: var(--pale-blue);
+  color: var(--blaster-blue);
+}

@@ -1,0 +1,16 @@
+{% extends "!layout.html" %}
+
+{# Keeps this example out of search engines, so nobody mistakes it for the official documents. #}
+{% block extrahead %}
+<meta name="robots" content="noindex">
+{{ super() }}
+{% endblock %}
+
+{# Label shown at the top of every page. #}
+{% block document %}
+<p class="unofficial"><strong>Example only, not an official Mines site.</strong>
+Text was copied from PDFs of the Faculty Handbook 2026-2027 and the Procedures Manual (Updated Summer 2026) on December 22, 2026.
+For the versions in force, use the <a href="https://catalog.mines.edu/facultyhandbook/">Faculty Handbook</a> and
+<a href="https://www.mines.edu/academic-affairs/">Academic Affairs</a>.</p>
+{{ super() }}
+{% endblock %}
